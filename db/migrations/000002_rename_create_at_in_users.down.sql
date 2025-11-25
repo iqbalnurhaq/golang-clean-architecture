@@ -1,0 +1,1 @@
+ALTER TABLE users RENAME COLUMN updated_at TO updated_att;
